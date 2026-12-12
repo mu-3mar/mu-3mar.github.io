@@ -58,7 +58,7 @@ export const experience: WorkExperience[] = [
     company: 'Cellula Technology',
     role: 'Machine Learning Intern',
     period: 'Oct 2025 – Dec 2025',
-    location: 'Remote',
+    location: 'Remote · Project-based',
   },
 ]
 

@@ -46,8 +46,8 @@ export const profileConfig: ProfileConfig = {
   name: 'Muhammad Ammar',
   firstName: 'Muhammad',
   initials: 'MA',
-  title: 'Machine Learning Engineer',
-  role: 'Machine Learning Engineer',
+  title: 'Junior AI/ML Engineer',
+  role: 'Junior AI/ML Engineer',
 
   headline: {
     lineOne: 'I build',
@@ -57,10 +57,10 @@ export const profileConfig: ProfileConfig = {
 
   heroSubtitle: 'From Data to Deployed ML Models',
   heroSummary:
-    'I build machine learning pipelines for classification, regression, and computer vision — from data preparation and feature engineering to model evaluation and FastAPI deployment.',
+    'I build end-to-end machine learning solutions across classification, regression, and computer vision — from data understanding, exploratory analysis, and preprocessing to model development, evaluation, and deployment.',
 
   aboutSummary:
-    'I am a Computer Science graduate and Junior AI/ML Engineer with hands-on experience building end-to-end machine learning, deep learning, and computer vision systems. I work across the full model lifecycle — from data preparation, exploratory analysis, and feature engineering to model evaluation, optimization, and deployment. My experience includes real-time object detection with YOLO, ONNX, and TensorRT, predictive modeling with Scikit-learn and XGBoost, and production-oriented model serving through FastAPI and Docker.',
+    'Computer Science graduate (2026) and Junior AI/ML Engineer with hands-on experience in data science, machine learning, and deep learning. I work across the end-to-end ML lifecycle, from data understanding, exploratory data analysis, and preprocessing to feature engineering, model development, and evaluation. My experience includes predictive modeling with Scikit-learn and XGBoost, deep learning and computer vision with PyTorch and YOLO, and model optimization and deployment using ONNX, TensorRT, FastAPI, and Docker.',
 
   aboutPillars: [
     'Computer vision',

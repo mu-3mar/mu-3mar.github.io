@@ -379,7 +379,7 @@ export const projects: Project[] = [
     problem:
       'Ride fares depend on non-linear relationships between pickup and drop-off locations, route distance, time patterns, passenger context, and weather. Raw trip data must be cleaned, transformed, and represented consistently so an inference service can estimate fares from the same feature contract used during training.',
     solution:
-      'Prepared approximately 500,000 trip records by removing unused identifiers and date fields, handling missing values, encoding categorical weather information, filtering selected outliers, and retaining correlation-selected features. Compared multiple regression models and selected XGBoost based on the lowest recorded MAE/MSE and highest R², then served the serialized model through FastAPI.',
+      'Prepared 1M+ trip records by removing unused identifiers and date fields, handling missing values, encoding categorical weather information, filtering selected outliers, and retaining correlation-selected features. Compared multiple regression models and selected XGBoost based on the lowest recorded MAE/MSE and highest R², then served the serialized model through FastAPI.',
     contribution:
       'Handled data cleaning, EDA, geospatial distance and bearing features, temporal feature extraction, model comparison, scaler fitting, artifact serialization, FastAPI request validation, standalone frontend integration, and Docker runtime deployment.',
     tech: [
@@ -418,7 +418,7 @@ export const projects: Project[] = [
       title: 'Dataset & Trip Features',
       source: 'Privately provided Uber fare dataset (not redistributed; the repository includes a similar public reference note)',
       stats: [
-        { label: 'Starting Records', value: '~500,000' },
+        { label: 'Starting Records', value: '1M+' },
         { label: 'Model Features', value: '18' },
         { label: 'Task', value: 'Regression' },
         { label: 'Split', value: '80/20' },
@@ -428,7 +428,7 @@ export const projects: Project[] = [
     },
     mlWorkflow: {
       dataPrep: [
-        'Prepared approximately 500,000 trip records through exploratory analysis and data-quality inspection.',
+        'Prepared 1M+ trip records through exploratory analysis and data-quality inspection.',
         'Removed unused identifier and date columns, dropped missing values, encoded categorical weather data, and filtered selected outliers.',
         'Extracted hour, day, month, weekday, and year from pickup datetime.',
         'Engineered geospatial distance and bearing features between trip coordinates.',
